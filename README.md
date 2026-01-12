@@ -45,8 +45,6 @@ gem 'kramdown-parser-gfm'
 [Demo](http://joshgerdes.com/jekyll-uno/)
 [Download](https://github.com/joshgerdes/jekyll-uno/archive/master.zip)
 
-![jekyll-uno - free Jekyll theme](/screenshot.png)
-
 ---
 
 ### Copyright and license

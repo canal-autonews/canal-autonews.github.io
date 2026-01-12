@@ -1,4 +1,5 @@
 @import 'https://fonts.googleapis.com/css?family=Raleway:400,700|Roboto+Slab:300,400)';
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap');
 /* http://meyerweb.com/eric/tools/css/reset/
 	 v2.0 | 20110126
 	 License: none (public domain)
@@ -17,7 +18,8 @@ article, aside, details, figcaption, figure, footer, header, hgroup, menu, nav, 
 	display: block; }
 
 body {
-	line-height: 1; }
+	line-height: 1;
+	font-family: 'Roboto', sans-serif; }
 
 ol, ul {
 	list-style: none; }
@@ -925,7 +927,7 @@ html {
 	max-height: 100%; }
 
 body {
-	font-family: "Raleway", sans-serif;
+	font-family: 'Roboto', sans-serif !important;
 	font-size: 1em;
 	color: #666666; }
 
@@ -943,7 +945,8 @@ a {
 		-o-transition: .5s;
 		-ms-transition: .5s;
 		-moz-transition: .5s;
-		-webkit-transition: .5s; }
+		-webkit-transition: .5s;
+		transition: .5s; }
 
 h1,
 h2,
@@ -953,7 +956,7 @@ h5,
 h5 {
 	margin-top: .8em;
 	margin-bottom: .4em;
-	font-family: "Roboto Slab", serif;
+	font-family: "Roboto", serif;
 	font-weight: lighter;
 	color: #333333;
 	-webkit-font-smoothing: antialiased; }
@@ -995,7 +998,7 @@ blockquote {
 	background: #f8f8f8;
 	border: 1px solid #eeeeee;
 	border-radius: 3px;
-	font-family: "Roboto Slab", serif;
+	font-family: "Roboto", serif;
 	font-weight: lighter;
 	font-style: italic;
 	font-size: 1.3em;
@@ -1063,7 +1066,7 @@ pre {
 	color: #999999; }
 
 .intro {
-	font-family: "Roboto Slab", serif;
+	font-family: "Roboto", serif;
 	font-size: 1.2em;
 	font-weight: lighter;
 	color: #999999; }
@@ -1196,7 +1199,7 @@ hr {
 	color: #FFF; }
 
 .panel-subtitle {
-	font-family: "Roboto Slab", serif;
+	font-family: "Roboto", serif;
 	font-size: 1.2em;
 	font-weight: lighter;
 	letter-spacing: 3px;
@@ -1367,7 +1370,6 @@ nav {
 	position: relative; }
 
 .navigation {
-	display: inline-block;
 	float: left;
 	position: relative;
 	margin: 0;
@@ -1519,12 +1521,12 @@ input[type="tel"] {
 	input[type="datetime"]::-moz-placeholder,
 	input[type="datetime-local"]::-moz-placeholder,
 	input[type="date"]::-moz-placeholder,
-	input[type="month"]::-moz-placeholder,
+	input[type="month"]::-webkit-input-placeholder,
 	input[type="time"]::-moz-placeholder,
 	input[type="week"]::-moz-placeholder,
 	input[type="number"]::-moz-placeholder,
 	input[type="email"]::-moz-placeholder,
-	input[type="url"]::-moz-placeholder,
+	input[type="url"]::-moz-input-placeholder,
 	input[type="search"]::-moz-placeholder,
 	input[type="tel"]::-moz-placeholder {
 		color: #cccccc; }

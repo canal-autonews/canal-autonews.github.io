@@ -1,19 +1,20 @@
 # Site settings
-title: Jekyll-Uno
-description: 'Jekyll-Uno - a minimal, responsive theme for Jekyll'
-url: 'http://joshgerdes.com/jekyll-uno'
-baseurl: '/jekyll-uno'
+title: Auto News
+description: 'Notícias e novidades do mundo automotivo. Veja as notícias completas no canal do YouTube.'
+url: 'https://canal-autonews.github.io'
+baseurl: ''
 # google_analytics: 'UA-XXXXXX-X'
 # disqus_shortname: 'your-disqus-name'
 # disable_landing_page: true
 
 author:
-  name: 'Josh Gerdes'
-  email: josh@joshgerdes.com
-  twitter_username: joshgerdes
-  facebook_username: joshgerdes
-  github_username:  joshgerdes
-  linkedin_username:  joshgerdes
+  name: 'Auto News'
+  email: autonews.canal@gmail.com
+  youtube_username: canal-autonews
+  # twitter_username: joshgerdes
+  # facebook_username: joshgerdes
+  # github_username:  joshgerdes
+  # linkedin_username:  joshgerdes
 
 defaults:
   -
@@ -41,4 +42,4 @@ kramdown:
   hard_wrap: false
 
 plugins: ['jekyll-paginate']
-exclude: ['README.md', 'Gemfile', 'Gemfile.lock', 'screenshot.png']
+exclude: ['README.md', 'Gemfile', 'Gemfile.lock']
